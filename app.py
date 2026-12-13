@@ -4,6 +4,8 @@ import pandas as pd
 import numpy as np
 from sklearn.preprocessing import StandardScaler
 
+import utils.transport
+import utils.session
 # Load model
 model = joblib.load('churn_model_rf.pkl')
 scaler = joblib.load('scaler.pkl')
